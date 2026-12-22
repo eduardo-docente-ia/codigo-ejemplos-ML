@@ -1,0 +1,1075 @@
+id_cliente,gasto_medio_mensual,visitas_semana,compras_mes,segmento
+1,108.33,3.26,5.52,Visitan pero gastan poco
+2,101.25,5.2,5.3,Visitan pero gastan poco
+3,60.9,3.18,5.08,Visitan pero gastan poco
+4,90.93,4.18,5.27,Visitan pero gastan poco
+5,114.94,3.34,4.75,Visitan pero gastan poco
+6,76.15,3.92,4.51,Visitan pero gastan poco
+7,70.3,4.33,4.85,Visitan pero gastan poco
+8,105.85,4.47,4.82,Visitan pero gastan poco
+9,85.52,4.35,5.07,Visitan pero gastan poco
+10,93.07,3.8,4.94,Visitan pero gastan poco
+11,153.71,3.87,5.11,Visitan pero gastan poco
+12,89.29,3.99,4.99,Visitan pero gastan poco
+13,81.16,3.27,4.61,Visitan pero gastan poco
+14,123.51,4.69,5.88,Visitan pero gastan poco
+15,46.56,3.26,4.49,Visitan pero gastan poco
+16,94.99,3.88,5.02,Visitan pero gastan poco
+17,166.02,3.69,3.81,Visitan pero gastan poco
+18,80.24,3.78,4.87,Visitan pero gastan poco
+19,79.63,3.96,4.75,Visitan pero gastan poco
+20,125.76,4.98,5.81,Visitan pero gastan poco
+21,93.87,3.73,5.2,Visitan pero gastan poco
+22,69.28,4.99,5.3,Visitan pero gastan poco
+23,133.22,3.98,4.75,Visitan pero gastan poco
+24,122.86,4.09,4.48,Visitan pero gastan poco
+25,77.33,3.3,4.89,Visitan pero gastan poco
+26,110.44,4.26,5.12,Visitan pero gastan poco
+27,100.66,3.76,4.82,Visitan pero gastan poco
+28,116.95,3.67,5.13,Visitan pero gastan poco
+29,128.12,3.98,4.8,Visitan pero gastan poco
+30,56.2,3.79,4.35,Visitan pero gastan poco
+31,103.61,4.05,4.12,Visitan pero gastan poco
+32,56.45,4.53,4.6,Visitan pero gastan poco
+33,69.3,3.98,4.74,Visitan pero gastan poco
+34,89.58,4.47,5.39,Visitan pero gastan poco
+35,88.73,3.73,4.34,Visitan pero gastan poco
+36,109.41,4.26,5.12,Visitan pero gastan poco
+37,103.93,3.81,5.71,Visitan pero gastan poco
+38,118.08,4.05,4.94,Visitan pero gastan poco
+39,62.58,4.67,5.33,Visitan pero gastan poco
+40,101.84,3.78,5.58,Visitan pero gastan poco
+41,157.73,4.39,4.99,Visitan pero gastan poco
+42,86.16,4.75,5.55,Visitan pero gastan poco
+43,60.54,3.79,5.52,Visitan pero gastan poco
+44,122.9,3.61,4.9,Visitan pero gastan poco
+45,123.05,4.0,5.13,Visitan pero gastan poco
+46,148.69,3.76,5.47,Visitan pero gastan poco
+47,92.67,4.17,5.72,Visitan pero gastan poco
+48,37.06,3.98,5.41,Visitan pero gastan poco
+49,79.08,4.06,5.31,Visitan pero gastan poco
+50,129.14,4.36,6.11,Visitan pero gastan poco
+51,83.57,4.53,5.69,Visitan pero gastan poco
+52,83.54,4.05,4.79,Visitan pero gastan poco
+53,134.31,4.66,5.07,Visitan pero gastan poco
+54,146.17,4.29,5.7,Visitan pero gastan poco
+55,69.54,3.64,4.43,Visitan pero gastan poco
+56,121.44,4.21,4.92,Visitan pero gastan poco
+57,137.86,3.63,4.78,Visitan pero gastan poco
+58,88.28,4.27,4.59,Visitan pero gastan poco
+59,40.3,4.13,4.98,Visitan pero gastan poco
+60,59.75,3.14,5.32,Visitan pero gastan poco
+61,50.34,4.84,4.91,Visitan pero gastan poco
+62,109.37,5.03,5.17,Visitan pero gastan poco
+63,77.66,3.65,5.75,Visitan pero gastan poco
+64,124.03,3.96,5.46,Visitan pero gastan poco
+65,89.47,4.85,5.33,Visitan pero gastan poco
+66,43.15,3.81,4.57,Visitan pero gastan poco
+67,127.34,4.52,3.88,Visitan pero gastan poco
+68,96.99,3.01,5.26,Visitan pero gastan poco
+69,89.8,3.93,5.63,Visitan pero gastan poco
+70,111.5,4.14,4.96,Visitan pero gastan poco
+71,152.65,4.19,4.88,Visitan pero gastan poco
+72,80.52,3.85,4.62,Visitan pero gastan poco
+73,131.06,3.82,5.25,Visitan pero gastan poco
+74,80.09,4.39,4.67,Visitan pero gastan poco
+75,103.91,4.32,5.4,Visitan pero gastan poco
+76,76.64,3.72,5.18,Visitan pero gastan poco
+77,179.85,3.55,5.11,Visitan pero gastan poco
+78,94.72,2.85,5.0,Visitan pero gastan poco
+79,76.54,4.17,5.29,Visitan pero gastan poco
+80,122.12,3.54,5.25,Visitan pero gastan poco
+81,129.7,3.39,4.58,Visitan pero gastan poco
+82,91.62,4.58,4.67,Visitan pero gastan poco
+83,64.81,3.87,5.93,Visitan pero gastan poco
+84,147.49,3.93,4.89,Visitan pero gastan poco
+85,110.87,3.31,5.78,Visitan pero gastan poco
+86,119.97,3.71,4.88,Visitan pero gastan poco
+87,136.12,3.21,4.6,Visitan pero gastan poco
+88,108.84,4.23,5.5,Visitan pero gastan poco
+89,102.54,3.26,4.91,Visitan pero gastan poco
+90,94.56,4.29,4.71,Visitan pero gastan poco
+91,75.07,3.43,4.69,Visitan pero gastan poco
+92,139.55,4.18,6.44,Visitan pero gastan poco
+93,92.97,4.19,4.65,Visitan pero gastan poco
+94,152.79,3.52,4.86,Visitan pero gastan poco
+95,67.46,3.18,4.49,Visitan pero gastan poco
+96,74.07,3.52,5.27,Visitan pero gastan poco
+97,140.31,3.65,5.92,Visitan pero gastan poco
+98,97.68,3.9,4.47,Visitan pero gastan poco
+99,96.51,4.33,4.21,Visitan pero gastan poco
+100,119.0,4.78,5.72,Visitan pero gastan poco
+101,67.25,4.5,5.02,Visitan pero gastan poco
+102,116.47,3.95,5.13,Visitan pero gastan poco
+103,97.44,4.52,5.99,Visitan pero gastan poco
+104,61.96,4.12,4.61,Visitan pero gastan poco
+105,27.93,3.71,5.51,Visitan pero gastan poco
+106,136.35,4.09,4.34,Visitan pero gastan poco
+107,120.11,3.95,4.92,Visitan pero gastan poco
+108,104.79,4.25,5.14,Visitan pero gastan poco
+109,96.66,3.59,5.34,Visitan pero gastan poco
+110,86.48,4.0,4.57,Visitan pero gastan poco
+111,115.14,3.51,4.89,Visitan pero gastan poco
+112,141.78,4.09,5.6,Visitan pero gastan poco
+113,95.32,4.29,5.42,Visitan pero gastan poco
+114,60.1,3.98,4.58,Visitan pero gastan poco
+115,41.43,4.26,5.11,Visitan pero gastan poco
+116,117.51,4.74,5.68,Visitan pero gastan poco
+117,105.82,3.11,5.39,Visitan pero gastan poco
+118,125.61,4.14,4.29,Visitan pero gastan poco
+119,114.84,3.92,5.17,Visitan pero gastan poco
+120,141.36,2.66,5.22,Visitan pero gastan poco
+121,82.78,3.77,4.72,Visitan pero gastan poco
+122,94.61,3.67,4.91,Visitan pero gastan poco
+123,105.49,4.63,5.0,Visitan pero gastan poco
+124,128.61,3.82,5.26,Visitan pero gastan poco
+125,97.2,4.69,4.83,Visitan pero gastan poco
+126,126.34,3.57,5.42,Visitan pero gastan poco
+127,95.52,3.84,4.15,Visitan pero gastan poco
+128,43.99,3.39,5.25,Visitan pero gastan poco
+129,80.8,4.1,5.67,Visitan pero gastan poco
+130,136.56,4.85,4.42,Visitan pero gastan poco
+131,50.9,4.21,5.54,Visitan pero gastan poco
+132,88.04,4.36,5.49,Visitan pero gastan poco
+133,67.22,3.63,4.06,Visitan pero gastan poco
+134,61.99,4.35,5.46,Visitan pero gastan poco
+135,74.47,3.35,4.02,Visitan pero gastan poco
+136,137.05,3.91,4.64,Visitan pero gastan poco
+137,79.3,3.72,4.77,Visitan pero gastan poco
+138,142.28,3.18,4.7,Visitan pero gastan poco
+139,87.01,4.14,5.14,Visitan pero gastan poco
+140,109.71,4.65,5.64,Visitan pero gastan poco
+141,122.71,3.5,5.78,Visitan pero gastan poco
+142,109.86,4.32,6.05,Visitan pero gastan poco
+143,148.06,3.73,5.38,Visitan pero gastan poco
+144,89.01,4.2,5.12,Visitan pero gastan poco
+145,151.33,2.73,4.92,Visitan pero gastan poco
+146,105.55,4.16,5.69,Visitan pero gastan poco
+147,69.72,4.59,5.6,Visitan pero gastan poco
+148,140.69,5.05,5.27,Visitan pero gastan poco
+149,133.23,4.48,4.03,Visitan pero gastan poco
+150,154.69,3.57,5.74,Visitan pero gastan poco
+151,95.27,4.67,5.02,Visitan pero gastan poco
+152,157.23,3.64,5.14,Visitan pero gastan poco
+153,81.44,3.31,4.75,Visitan pero gastan poco
+154,109.64,3.89,5.5,Visitan pero gastan poco
+155,97.38,4.02,4.87,Visitan pero gastan poco
+156,117.59,4.46,5.62,Visitan pero gastan poco
+157,88.5,3.92,5.24,Visitan pero gastan poco
+158,128.99,4.17,5.14,Visitan pero gastan poco
+159,32.24,4.44,5.02,Visitan pero gastan poco
+160,107.88,3.21,4.67,Visitan pero gastan poco
+161,118.83,4.41,4.6,Visitan pero gastan poco
+162,135.86,3.37,5.13,Visitan pero gastan poco
+163,79.77,3.84,4.76,Visitan pero gastan poco
+164,168.93,3.85,5.23,Visitan pero gastan poco
+165,74.43,4.21,5.71,Visitan pero gastan poco
+166,112.99,4.31,4.81,Visitan pero gastan poco
+167,79.65,3.55,4.54,Visitan pero gastan poco
+168,81.05,3.11,5.98,Visitan pero gastan poco
+169,99.58,3.37,5.25,Visitan pero gastan poco
+170,65.51,3.48,4.9,Visitan pero gastan poco
+171,76.5,4.94,4.9,Visitan pero gastan poco
+172,67.21,4.15,5.2,Visitan pero gastan poco
+173,101.21,3.81,5.03,Visitan pero gastan poco
+174,108.59,3.92,4.92,Visitan pero gastan poco
+175,85.29,4.61,5.5,Visitan pero gastan poco
+176,95.42,4.01,4.77,Visitan pero gastan poco
+177,84.47,3.81,4.97,Visitan pero gastan poco
+178,105.65,3.15,4.5,Visitan pero gastan poco
+179,82.59,4.05,4.87,Visitan pero gastan poco
+180,28.18,3.65,5.43,Visitan pero gastan poco
+181,132.28,4.26,4.92,Visitan pero gastan poco
+182,99.87,4.62,4.6,Visitan pero gastan poco
+183,123.04,4.17,4.89,Visitan pero gastan poco
+184,101.28,4.18,5.41,Visitan pero gastan poco
+185,80.05,4.21,6.43,Visitan pero gastan poco
+186,129.87,3.62,3.99,Visitan pero gastan poco
+187,89.37,3.97,5.02,Visitan pero gastan poco
+188,83.93,4.15,4.72,Visitan pero gastan poco
+189,96.95,4.56,5.02,Visitan pero gastan poco
+190,103.52,4.24,5.39,Visitan pero gastan poco
+191,72.34,3.56,4.6,Visitan pero gastan poco
+192,104.41,4.3,5.23,Visitan pero gastan poco
+193,68.02,4.82,4.66,Visitan pero gastan poco
+194,128.82,5.15,5.39,Visitan pero gastan poco
+195,122.73,4.63,4.85,Visitan pero gastan poco
+196,65.48,3.79,5.05,Visitan pero gastan poco
+197,116.9,3.55,5.09,Visitan pero gastan poco
+198,107.97,3.27,4.69,Visitan pero gastan poco
+199,94.88,2.27,5.75,Visitan pero gastan poco
+200,33.15,3.97,5.5,Visitan pero gastan poco
+201,117.39,4.59,4.91,Visitan pero gastan poco
+202,127.67,3.84,4.52,Visitan pero gastan poco
+203,136.45,3.72,3.86,Visitan pero gastan poco
+204,101.52,4.01,4.58,Visitan pero gastan poco
+205,130.72,4.88,4.84,Visitan pero gastan poco
+206,98.6,3.31,5.04,Visitan pero gastan poco
+207,70.85,3.75,5.11,Visitan pero gastan poco
+208,100.35,4.08,6.03,Visitan pero gastan poco
+209,42.02,4.56,5.53,Visitan pero gastan poco
+210,108.07,3.83,4.73,Visitan pero gastan poco
+211,130.86,4.21,4.87,Visitan pero gastan poco
+212,94.48,3.59,5.12,Visitan pero gastan poco
+213,75.66,3.65,4.56,Visitan pero gastan poco
+214,110.79,4.1,4.77,Visitan pero gastan poco
+215,120.48,4.3,6.04,Visitan pero gastan poco
+216,160.8,4.45,4.45,Visitan pero gastan poco
+217,81.83,2.84,5.71,Visitan pero gastan poco
+218,123.95,4.39,4.7,Visitan pero gastan poco
+219,109.75,3.43,5.1,Visitan pero gastan poco
+220,65.95,3.57,4.79,Visitan pero gastan poco
+221,79.97,3.57,4.39,Visitan pero gastan poco
+222,118.93,3.78,5.23,Visitan pero gastan poco
+223,75.62,4.7,4.18,Visitan pero gastan poco
+224,139.88,4.4,3.96,Visitan pero gastan poco
+225,113.94,3.07,5.13,Visitan pero gastan poco
+226,90.21,4.19,5.4,Visitan pero gastan poco
+227,64.55,4.73,5.84,Visitan pero gastan poco
+228,97.59,4.57,4.92,Visitan pero gastan poco
+229,60.42,3.38,4.11,Visitan pero gastan poco
+230,127.62,4.0,4.27,Visitan pero gastan poco
+231,60.09,3.85,4.73,Visitan pero gastan poco
+232,142.73,3.9,5.48,Visitan pero gastan poco
+233,111.93,3.67,5.26,Visitan pero gastan poco
+234,90.34,4.56,5.82,Visitan pero gastan poco
+235,106.1,3.08,4.67,Visitan pero gastan poco
+236,112.05,3.56,5.04,Visitan pero gastan poco
+237,37.27,4.54,4.89,Visitan pero gastan poco
+238,98.13,4.54,4.36,Visitan pero gastan poco
+239,102.49,4.13,5.75,Visitan pero gastan poco
+240,112.11,4.05,4.23,Visitan pero gastan poco
+241,120.05,4.71,4.45,Visitan pero gastan poco
+242,116.64,3.17,4.62,Visitan pero gastan poco
+243,111.49,4.29,5.15,Visitan pero gastan poco
+244,93.29,3.64,4.89,Visitan pero gastan poco
+245,76.67,3.81,5.3,Visitan pero gastan poco
+246,61.48,3.55,5.59,Visitan pero gastan poco
+247,98.03,3.69,5.05,Visitan pero gastan poco
+248,124.77,4.78,4.97,Visitan pero gastan poco
+249,141.75,4.11,5.47,Visitan pero gastan poco
+250,73.01,4.06,5.53,Visitan pero gastan poco
+251,100.13,3.64,5.11,Visitan pero gastan poco
+252,137.73,3.17,5.26,Visitan pero gastan poco
+253,91.09,4.46,5.57,Visitan pero gastan poco
+254,157.07,4.18,5.18,Visitan pero gastan poco
+255,96.2,3.25,4.33,Visitan pero gastan poco
+256,139.74,3.9,5.09,Visitan pero gastan poco
+257,98.01,4.23,4.46,Visitan pero gastan poco
+258,134.96,4.01,4.6,Visitan pero gastan poco
+259,113.28,4.89,3.89,Visitan pero gastan poco
+260,101.3,3.39,5.19,Visitan pero gastan poco
+261,123.63,4.07,5.57,Visitan pero gastan poco
+262,82.33,4.59,5.41,Visitan pero gastan poco
+263,129.77,4.08,5.1,Visitan pero gastan poco
+264,92.54,3.47,4.15,Visitan pero gastan poco
+265,69.36,4.36,4.49,Visitan pero gastan poco
+266,38.0,4.19,5.34,Visitan pero gastan poco
+267,131.14,4.41,5.44,Visitan pero gastan poco
+268,151.08,3.98,4.65,Visitan pero gastan poco
+269,100.51,3.56,4.45,Visitan pero gastan poco
+270,100.93,4.37,4.62,Visitan pero gastan poco
+271,68.28,3.71,5.01,Visitan pero gastan poco
+272,40.15,4.68,5.42,Visitan pero gastan poco
+273,81.5,4.1,5.06,Visitan pero gastan poco
+274,157.19,5.04,5.34,Visitan pero gastan poco
+275,107.64,4.24,5.1,Visitan pero gastan poco
+276,112.13,4.19,4.98,Visitan pero gastan poco
+277,111.73,4.06,5.18,Visitan pero gastan poco
+278,68.41,4.54,4.12,Visitan pero gastan poco
+279,99.03,4.02,4.87,Visitan pero gastan poco
+280,54.74,4.01,4.9,Visitan pero gastan poco
+281,125.74,4.35,5.02,Visitan pero gastan poco
+282,121.33,4.37,4.98,Visitan pero gastan poco
+283,102.88,4.79,5.45,Visitan pero gastan poco
+284,116.79,3.78,4.34,Visitan pero gastan poco
+285,124.56,2.97,4.23,Visitan pero gastan poco
+286,73.03,3.77,5.13,Visitan pero gastan poco
+287,118.23,3.52,4.69,Visitan pero gastan poco
+288,138.7,3.58,5.42,Visitan pero gastan poco
+289,112.07,3.44,5.6,Visitan pero gastan poco
+290,72.47,4.7,3.97,Visitan pero gastan poco
+291,97.53,4.46,5.85,Visitan pero gastan poco
+292,99.18,4.4,5.35,Visitan pero gastan poco
+293,92.93,3.29,4.67,Visitan pero gastan poco
+294,86.09,3.12,4.89,Visitan pero gastan poco
+295,114.56,3.15,4.82,Visitan pero gastan poco
+296,101.63,4.64,5.64,Visitan pero gastan poco
+297,129.35,4.2,5.0,Visitan pero gastan poco
+298,51.93,4.91,4.96,Visitan pero gastan poco
+299,103.48,4.52,5.61,Visitan pero gastan poco
+300,125.97,3.61,4.4,Visitan pero gastan poco
+301,243.63,3.86,15.52,Fieles y activos
+302,334.07,4.97,11.01,Fieles y activos
+303,269.95,6.04,14.43,Fieles y activos
+304,293.04,4.1,11.35,Fieles y activos
+305,337.35,3.29,11.41,Fieles y activos
+306,293.15,4.81,14.67,Fieles y activos
+307,320.01,4.45,11.65,Fieles y activos
+308,252.13,5.46,11.83,Fieles y activos
+309,295.78,3.15,14.24,Fieles y activos
+310,251.22,5.52,13.24,Fieles y activos
+311,298.14,3.17,11.35,Fieles y activos
+312,332.47,5.99,9.97,Fieles y activos
+313,321.79,4.07,12.03,Fieles y activos
+314,387.33,6.48,11.73,Fieles y activos
+315,281.38,5.38,12.71,Fieles y activos
+316,212.47,4.33,11.69,Fieles y activos
+317,266.7,5.7,13.49,Fieles y activos
+318,240.37,5.35,14.83,Fieles y activos
+319,257.31,5.14,12.23,Fieles y activos
+320,257.81,6.62,15.46,Fieles y activos
+321,290.97,4.71,11.18,Fieles y activos
+322,247.67,4.23,13.52,Fieles y activos
+323,268.16,4.71,11.86,Fieles y activos
+324,284.59,3.97,11.61,Fieles y activos
+325,292.78,6.15,11.71,Fieles y activos
+326,308.18,5.98,11.06,Fieles y activos
+327,333.59,5.42,12.55,Fieles y activos
+328,336.03,5.91,11.83,Fieles y activos
+329,330.83,4.75,12.65,Fieles y activos
+330,230.83,5.38,11.81,Fieles y activos
+331,259.87,5.18,12.81,Fieles y activos
+332,303.66,6.32,12.97,Fieles y activos
+333,209.92,4.96,10.0,Fieles y activos
+334,340.33,2.73,10.12,Fieles y activos
+335,439.66,5.94,11.21,Fieles y activos
+336,366.06,5.04,9.91,Fieles y activos
+337,269.77,5.75,13.53,Fieles y activos
+338,284.66,4.77,9.97,Fieles y activos
+339,295.25,3.54,12.28,Fieles y activos
+340,319.77,5.85,9.77,Fieles y activos
+341,209.02,4.56,14.14,Fieles y activos
+342,315.38,4.87,10.53,Fieles y activos
+343,274.76,7.0,10.93,Fieles y activos
+344,350.08,4.13,12.74,Fieles y activos
+345,319.04,5.62,12.12,Fieles y activos
+346,333.72,5.73,13.47,Fieles y activos
+347,220.11,5.2,13.5,Fieles y activos
+348,284.65,3.64,13.2,Fieles y activos
+349,280.98,6.44,11.2,Fieles y activos
+350,301.82,4.5,12.18,Fieles y activos
+351,318.01,4.51,11.72,Fieles y activos
+352,285.23,5.32,11.09,Fieles y activos
+353,200.04,3.87,12.8,Fieles y activos
+354,324.92,5.68,12.19,Fieles y activos
+355,290.65,4.81,13.05,Fieles y activos
+356,350.27,5.28,12.03,Fieles y activos
+357,237.82,3.82,12.91,Fieles y activos
+358,389.36,4.45,11.22,Fieles y activos
+359,265.56,5.7,9.73,Fieles y activos
+360,327.94,4.53,12.75,Fieles y activos
+361,296.27,4.12,10.14,Fieles y activos
+362,427.56,5.03,13.93,Fieles y activos
+363,315.95,7.0,12.96,Fieles y activos
+364,254.9,6.98,12.94,Fieles y activos
+365,250.3,6.94,10.26,Fieles y activos
+366,333.58,6.66,12.34,Fieles y activos
+367,307.94,5.44,12.43,Fieles y activos
+368,308.89,5.87,10.11,Fieles y activos
+369,263.12,5.14,10.83,Fieles y activos
+370,268.6,4.89,9.81,Fieles y activos
+371,325.64,6.01,12.59,Fieles y activos
+372,337.53,6.55,13.41,Fieles y activos
+373,260.62,5.24,10.64,Fieles y activos
+374,347.17,4.17,11.87,Fieles y activos
+375,312.57,5.89,10.89,Fieles y activos
+376,417.41,3.4,12.1,Fieles y activos
+377,268.07,5.03,13.57,Fieles y activos
+378,386.74,4.09,14.29,Fieles y activos
+379,316.34,5.89,8.1,Fieles y activos
+380,322.21,5.23,12.01,Fieles y activos
+381,255.2,3.59,12.9,Fieles y activos
+382,332.36,5.77,12.75,Fieles y activos
+383,411.07,4.36,12.99,Fieles y activos
+384,251.95,4.01,13.27,Fieles y activos
+385,331.34,5.79,12.29,Fieles y activos
+386,331.4,3.48,12.66,Fieles y activos
+387,317.91,5.58,12.46,Fieles y activos
+388,264.82,3.96,9.79,Fieles y activos
+389,332.21,4.91,12.74,Fieles y activos
+390,255.84,4.42,10.75,Fieles y activos
+391,289.4,6.29,12.84,Fieles y activos
+392,317.76,4.74,12.86,Fieles y activos
+393,316.35,4.96,12.31,Fieles y activos
+394,324.5,4.89,11.68,Fieles y activos
+395,339.28,4.75,12.95,Fieles y activos
+396,273.19,4.5,9.84,Fieles y activos
+397,264.06,5.71,11.9,Fieles y activos
+398,318.27,7.0,12.72,Fieles y activos
+399,241.37,5.84,10.41,Fieles y activos
+400,292.71,4.35,9.64,Fieles y activos
+401,320.52,4.84,11.8,Fieles y activos
+402,270.68,5.74,12.44,Fieles y activos
+403,303.14,5.17,13.26,Fieles y activos
+404,328.29,4.16,10.46,Fieles y activos
+405,211.69,3.78,11.23,Fieles y activos
+406,331.8,5.11,11.22,Fieles y activos
+407,318.23,6.54,12.72,Fieles y activos
+408,313.32,5.56,13.44,Fieles y activos
+409,341.08,4.29,10.25,Fieles y activos
+410,373.57,3.98,11.4,Fieles y activos
+411,293.46,5.96,11.06,Fieles y activos
+412,333.37,4.86,11.66,Fieles y activos
+413,366.28,2.67,12.96,Fieles y activos
+414,282.02,3.92,11.76,Fieles y activos
+415,422.37,6.5,12.78,Fieles y activos
+416,305.9,5.18,13.53,Fieles y activos
+417,378.85,5.82,10.88,Fieles y activos
+418,296.44,4.66,9.99,Fieles y activos
+419,329.06,5.69,12.11,Fieles y activos
+420,298.22,5.42,10.68,Fieles y activos
+421,240.66,5.75,10.42,Fieles y activos
+422,335.29,4.79,13.75,Fieles y activos
+423,325.89,5.44,13.16,Fieles y activos
+424,347.96,4.54,11.13,Fieles y activos
+425,324.98,4.58,11.56,Fieles y activos
+426,301.46,5.83,13.23,Fieles y activos
+427,329.47,7.0,11.55,Fieles y activos
+428,315.5,5.22,13.58,Fieles y activos
+429,354.92,4.47,13.85,Fieles y activos
+430,328.38,6.6,10.56,Fieles y activos
+431,287.22,5.46,15.33,Fieles y activos
+432,330.7,5.39,8.17,Fieles y activos
+433,281.83,4.58,11.57,Fieles y activos
+434,277.76,2.58,13.2,Fieles y activos
+435,381.54,5.72,13.15,Fieles y activos
+436,266.52,4.06,8.79,Fieles y activos
+437,378.72,4.58,10.78,Fieles y activos
+438,325.0,4.64,16.86,Fieles y activos
+439,266.83,3.32,11.84,Fieles y activos
+440,312.15,3.72,12.74,Fieles y activos
+441,240.13,3.08,14.32,Fieles y activos
+442,199.47,6.1,12.41,Fieles y activos
+443,305.51,5.93,11.36,Fieles y activos
+444,348.38,6.65,11.61,Fieles y activos
+445,293.55,3.19,14.12,Fieles y activos
+446,269.12,4.05,13.23,Fieles y activos
+447,340.35,4.52,13.83,Fieles y activos
+448,405.78,5.1,12.86,Fieles y activos
+449,369.02,4.72,10.04,Fieles y activos
+450,337.14,6.25,12.02,Fieles y activos
+451,298.5,5.54,12.44,Fieles y activos
+452,266.47,4.83,9.39,Fieles y activos
+453,229.03,4.36,11.26,Fieles y activos
+454,320.98,4.61,10.54,Fieles y activos
+455,264.64,6.63,11.66,Fieles y activos
+456,209.22,6.21,11.93,Fieles y activos
+457,333.56,5.95,11.1,Fieles y activos
+458,356.74,4.57,12.91,Fieles y activos
+459,343.03,2.81,13.8,Fieles y activos
+460,448.32,5.46,12.09,Fieles y activos
+461,360.22,3.9,12.3,Fieles y activos
+462,283.31,4.78,9.99,Fieles y activos
+463,331.08,4.84,12.71,Fieles y activos
+464,305.67,4.9,11.53,Fieles y activos
+465,339.39,3.66,11.47,Fieles y activos
+466,314.75,3.24,13.37,Fieles y activos
+467,212.82,4.24,12.06,Fieles y activos
+468,351.74,5.13,12.34,Fieles y activos
+469,350.97,3.46,12.09,Fieles y activos
+470,235.33,3.88,12.87,Fieles y activos
+471,264.76,5.45,11.16,Fieles y activos
+472,222.03,7.0,11.1,Fieles y activos
+473,271.46,4.93,12.02,Fieles y activos
+474,262.72,5.77,9.85,Fieles y activos
+475,252.29,4.17,11.4,Fieles y activos
+476,368.27,4.95,13.58,Fieles y activos
+477,291.66,3.84,12.78,Fieles y activos
+478,302.66,5.88,10.46,Fieles y activos
+479,218.76,5.42,13.75,Fieles y activos
+480,301.01,4.99,11.82,Fieles y activos
+481,198.5,4.25,12.48,Fieles y activos
+482,344.44,4.95,11.47,Fieles y activos
+483,253.19,5.41,12.18,Fieles y activos
+484,280.4,3.88,13.3,Fieles y activos
+485,365.82,5.41,11.52,Fieles y activos
+486,355.74,4.26,12.38,Fieles y activos
+487,318.09,5.68,11.96,Fieles y activos
+488,354.61,5.12,12.37,Fieles y activos
+489,287.79,4.58,12.14,Fieles y activos
+490,203.15,4.74,12.46,Fieles y activos
+491,292.9,4.69,15.76,Fieles y activos
+492,348.8,4.76,15.71,Fieles y activos
+493,243.85,5.59,10.88,Fieles y activos
+494,145.16,6.89,10.4,Fieles y activos
+495,273.54,5.15,12.01,Fieles y activos
+496,237.1,6.77,10.78,Fieles y activos
+497,313.24,4.89,10.88,Fieles y activos
+498,275.48,4.57,11.81,Fieles y activos
+499,254.73,5.32,9.84,Fieles y activos
+500,428.21,5.94,10.17,Fieles y activos
+501,309.54,5.24,9.97,Fieles y activos
+502,247.41,3.33,12.76,Fieles y activos
+503,271.17,3.44,13.62,Fieles y activos
+504,228.39,5.2,11.05,Fieles y activos
+505,388.05,6.59,10.52,Fieles y activos
+506,249.28,5.08,12.9,Fieles y activos
+507,242.86,4.95,10.47,Fieles y activos
+508,268.69,5.71,12.39,Fieles y activos
+509,306.61,5.87,12.98,Fieles y activos
+510,317.8,4.87,12.53,Fieles y activos
+511,297.1,7.0,12.74,Fieles y activos
+512,310.22,3.4,12.52,Fieles y activos
+513,323.42,5.38,12.97,Fieles y activos
+514,269.07,5.41,13.18,Fieles y activos
+515,330.18,3.18,12.36,Fieles y activos
+516,285.75,5.84,10.46,Fieles y activos
+517,295.37,5.46,11.63,Fieles y activos
+518,327.22,6.49,12.28,Fieles y activos
+519,317.14,5.68,12.57,Fieles y activos
+520,284.58,5.66,14.25,Fieles y activos
+521,243.87,4.84,16.05,Fieles y activos
+522,323.98,6.31,9.15,Fieles y activos
+523,285.51,4.31,9.84,Fieles y activos
+524,319.03,4.61,9.12,Fieles y activos
+525,320.46,3.7,9.89,Fieles y activos
+526,321.45,4.36,11.22,Fieles y activos
+527,216.25,6.24,11.12,Fieles y activos
+528,288.49,5.03,12.95,Fieles y activos
+529,254.42,4.01,12.02,Fieles y activos
+530,242.27,5.0,11.23,Fieles y activos
+531,251.49,6.9,10.41,Fieles y activos
+532,352.47,6.51,10.3,Fieles y activos
+533,412.31,5.59,10.57,Fieles y activos
+534,342.9,4.98,8.81,Fieles y activos
+535,247.78,3.65,11.27,Fieles y activos
+536,274.45,4.65,11.66,Fieles y activos
+537,381.36,4.91,11.48,Fieles y activos
+538,340.63,6.0,15.67,Fieles y activos
+539,284.19,7.0,13.7,Fieles y activos
+540,250.58,5.3,10.1,Fieles y activos
+541,283.8,5.64,12.88,Fieles y activos
+542,277.25,6.72,12.72,Fieles y activos
+543,296.05,3.61,10.05,Fieles y activos
+544,301.53,5.86,14.21,Fieles y activos
+545,324.4,6.11,12.05,Fieles y activos
+546,302.82,5.22,11.19,Fieles y activos
+547,267.93,3.62,12.24,Fieles y activos
+548,321.98,5.23,12.77,Fieles y activos
+549,429.05,5.39,9.29,Fieles y activos
+550,313.53,4.48,10.81,Fieles y activos
+551,271.28,4.54,13.51,Fieles y activos
+552,303.87,6.05,13.17,Fieles y activos
+553,260.5,4.84,12.14,Fieles y activos
+554,336.24,4.42,12.21,Fieles y activos
+555,289.48,4.09,12.55,Fieles y activos
+556,321.61,4.17,11.59,Fieles y activos
+557,309.38,5.06,15.17,Fieles y activos
+558,191.31,4.59,10.5,Fieles y activos
+559,269.38,4.04,14.07,Fieles y activos
+560,264.76,4.16,12.02,Fieles y activos
+561,317.04,3.92,13.07,Fieles y activos
+562,323.7,4.5,9.56,Fieles y activos
+563,292.41,4.86,12.83,Fieles y activos
+564,350.77,3.91,11.43,Fieles y activos
+565,184.37,3.97,15.35,Fieles y activos
+566,224.68,5.07,12.29,Fieles y activos
+567,261.44,3.31,12.41,Fieles y activos
+568,349.79,4.42,11.23,Fieles y activos
+569,224.71,3.28,11.89,Fieles y activos
+570,343.86,4.53,8.55,Fieles y activos
+571,218.0,5.21,13.41,Fieles y activos
+572,315.77,3.92,11.88,Fieles y activos
+573,174.67,6.2,11.7,Fieles y activos
+574,248.89,4.37,8.29,Fieles y activos
+575,250.46,3.89,12.31,Fieles y activos
+576,263.85,3.78,12.41,Fieles y activos
+577,153.48,2.98,12.38,Fieles y activos
+578,282.87,3.33,13.59,Fieles y activos
+579,321.82,5.81,10.41,Fieles y activos
+580,240.83,2.46,13.48,Fieles y activos
+581,307.41,6.21,14.72,Fieles y activos
+582,295.75,4.13,13.32,Fieles y activos
+583,202.62,6.37,12.75,Fieles y activos
+584,361.3,4.03,9.69,Fieles y activos
+585,301.38,7.0,12.48,Fieles y activos
+586,284.21,4.25,10.98,Fieles y activos
+587,354.63,5.17,11.76,Fieles y activos
+588,321.46,4.13,11.5,Fieles y activos
+589,306.26,5.79,11.08,Fieles y activos
+590,316.51,5.34,13.33,Fieles y activos
+591,275.34,4.86,11.34,Fieles y activos
+592,243.3,5.24,11.37,Fieles y activos
+593,229.99,5.58,9.7,Fieles y activos
+594,282.62,5.89,10.33,Fieles y activos
+595,399.43,5.74,11.41,Fieles y activos
+596,295.72,5.27,13.6,Fieles y activos
+597,272.14,6.76,9.36,Fieles y activos
+598,232.62,4.42,11.78,Fieles y activos
+599,356.85,5.98,11.51,Fieles y activos
+600,261.83,4.05,11.28,Fieles y activos
+601,444.97,0.78,1.62,Gran gasto ocasional
+602,542.99,1.32,2.63,Gran gasto ocasional
+603,602.43,0.6,3.36,Gran gasto ocasional
+604,595.18,1.09,1.5,Gran gasto ocasional
+605,369.2,1.88,3.24,Gran gasto ocasional
+606,545.74,1.37,2.67,Gran gasto ocasional
+607,669.92,1.57,2.81,Gran gasto ocasional
+608,307.16,1.87,1.45,Gran gasto ocasional
+609,558.76,0.55,5.14,Gran gasto ocasional
+610,463.92,0.18,3.02,Gran gasto ocasional
+611,451.77,0.4,3.99,Gran gasto ocasional
+612,395.88,0.93,2.89,Gran gasto ocasional
+613,569.67,0.63,2.55,Gran gasto ocasional
+614,623.59,1.01,3.92,Gran gasto ocasional
+615,498.85,1.45,4.37,Gran gasto ocasional
+616,358.56,1.07,3.89,Gran gasto ocasional
+617,478.56,1.22,2.03,Gran gasto ocasional
+618,410.55,1.8,0.56,Gran gasto ocasional
+619,408.17,0.82,4.0,Gran gasto ocasional
+620,537.3,0.99,3.48,Gran gasto ocasional
+621,493.23,1.1,2.33,Gran gasto ocasional
+622,460.97,0.63,4.25,Gran gasto ocasional
+623,310.22,0.14,3.19,Gran gasto ocasional
+624,402.82,0.66,4.46,Gran gasto ocasional
+625,413.62,1.36,2.06,Gran gasto ocasional
+626,493.92,1.92,1.87,Gran gasto ocasional
+627,638.11,1.79,2.79,Gran gasto ocasional
+628,477.11,1.37,3.06,Gran gasto ocasional
+629,690.39,0.81,4.21,Gran gasto ocasional
+630,424.03,1.86,3.82,Gran gasto ocasional
+631,427.79,2.51,4.09,Gran gasto ocasional
+632,489.47,2.99,3.15,Gran gasto ocasional
+633,592.69,0.67,3.07,Gran gasto ocasional
+634,489.68,0.62,3.07,Gran gasto ocasional
+635,427.37,0.17,3.15,Gran gasto ocasional
+636,511.3,0.16,3.94,Gran gasto ocasional
+637,549.04,1.82,2.88,Gran gasto ocasional
+638,331.54,1.11,3.11,Gran gasto ocasional
+639,427.93,1.17,2.66,Gran gasto ocasional
+640,468.12,2.46,3.45,Gran gasto ocasional
+641,487.49,0.61,3.22,Gran gasto ocasional
+642,418.03,2.6,2.95,Gran gasto ocasional
+643,477.31,0.75,2.99,Gran gasto ocasional
+644,592.46,1.03,2.29,Gran gasto ocasional
+645,632.82,1.08,2.88,Gran gasto ocasional
+646,382.44,2.05,2.07,Gran gasto ocasional
+647,502.03,2.42,1.92,Gran gasto ocasional
+648,541.59,1.67,3.45,Gran gasto ocasional
+649,544.87,0.16,3.04,Gran gasto ocasional
+650,437.02,1.18,2.92,Gran gasto ocasional
+651,560.44,0.96,3.11,Gran gasto ocasional
+652,521.32,2.21,4.34,Gran gasto ocasional
+653,495.26,1.16,3.54,Gran gasto ocasional
+654,432.57,0.18,0.88,Gran gasto ocasional
+655,575.67,0.5,2.88,Gran gasto ocasional
+656,505.89,1.68,1.96,Gran gasto ocasional
+657,458.71,1.86,2.81,Gran gasto ocasional
+658,642.6,1.06,4.13,Gran gasto ocasional
+659,585.54,0.27,2.7,Gran gasto ocasional
+660,502.68,1.95,2.43,Gran gasto ocasional
+661,530.06,0.39,2.41,Gran gasto ocasional
+662,499.08,0.75,3.44,Gran gasto ocasional
+663,532.52,0.83,2.56,Gran gasto ocasional
+664,510.09,0.18,3.4,Gran gasto ocasional
+665,440.69,1.89,2.3,Gran gasto ocasional
+666,489.1,0.23,1.4,Gran gasto ocasional
+667,403.27,1.04,3.82,Gran gasto ocasional
+668,584.17,1.07,3.55,Gran gasto ocasional
+669,437.79,2.11,4.64,Gran gasto ocasional
+670,478.23,1.73,2.01,Gran gasto ocasional
+671,561.87,0.76,2.0,Gran gasto ocasional
+672,278.43,1.38,1.2,Poco implicados
+673,462.23,2.11,2.96,Gran gasto ocasional
+674,460.71,2.0,3.96,Gran gasto ocasional
+675,610.09,2.08,3.58,Gran gasto ocasional
+676,575.97,1.28,3.5,Gran gasto ocasional
+677,561.77,0.57,2.84,Gran gasto ocasional
+678,354.99,1.59,2.56,Gran gasto ocasional
+679,370.61,1.54,2.77,Gran gasto ocasional
+680,640.43,0.67,2.91,Gran gasto ocasional
+681,474.14,0.62,1.83,Gran gasto ocasional
+682,603.39,1.21,2.31,Gran gasto ocasional
+683,635.93,1.04,3.78,Gran gasto ocasional
+684,447.42,0.52,3.18,Gran gasto ocasional
+685,339.74,1.18,3.6,Gran gasto ocasional
+686,627.77,2.38,3.05,Gran gasto ocasional
+687,584.26,2.35,3.72,Gran gasto ocasional
+688,348.27,0.52,1.47,Gran gasto ocasional
+689,611.48,1.04,4.05,Gran gasto ocasional
+690,399.17,1.33,3.66,Gran gasto ocasional
+691,400.68,1.54,2.79,Gran gasto ocasional
+692,476.14,1.9,3.58,Gran gasto ocasional
+693,568.7,1.67,3.91,Gran gasto ocasional
+694,386.51,1.28,3.59,Gran gasto ocasional
+695,555.76,0.35,2.76,Gran gasto ocasional
+696,467.96,1.04,1.4,Gran gasto ocasional
+697,448.23,0.5,4.2,Gran gasto ocasional
+698,488.39,0.53,3.99,Gran gasto ocasional
+699,481.79,2.26,3.9,Gran gasto ocasional
+700,456.88,0.76,1.87,Gran gasto ocasional
+701,540.61,0.58,3.48,Gran gasto ocasional
+702,705.22,0.2,2.24,Gran gasto ocasional
+703,457.96,0.7,3.02,Gran gasto ocasional
+704,345.07,1.27,4.57,Gran gasto ocasional
+705,516.03,1.99,4.49,Gran gasto ocasional
+706,542.14,0.59,3.48,Gran gasto ocasional
+707,618.13,1.65,2.78,Gran gasto ocasional
+708,500.47,1.62,1.9,Gran gasto ocasional
+709,404.95,0.5,2.38,Gran gasto ocasional
+710,419.56,1.88,4.08,Gran gasto ocasional
+711,424.41,0.18,2.65,Gran gasto ocasional
+712,511.68,1.99,2.2,Gran gasto ocasional
+713,503.93,1.49,2.96,Gran gasto ocasional
+714,416.87,2.05,2.31,Gran gasto ocasional
+715,750.85,0.8,3.18,Gran gasto ocasional
+716,504.07,0.56,2.31,Gran gasto ocasional
+717,394.95,0.83,2.91,Gran gasto ocasional
+718,446.48,2.4,1.97,Gran gasto ocasional
+719,464.84,1.04,2.3,Gran gasto ocasional
+720,367.69,2.52,1.7,Gran gasto ocasional
+721,584.69,0.85,3.05,Gran gasto ocasional
+722,496.56,0.8,1.43,Gran gasto ocasional
+723,562.19,1.94,2.12,Gran gasto ocasional
+724,544.64,3.08,2.89,Gran gasto ocasional
+725,522.26,0.9,4.13,Gran gasto ocasional
+726,361.55,2.27,4.18,Gran gasto ocasional
+727,629.92,1.1,3.94,Gran gasto ocasional
+728,472.51,0.35,1.75,Gran gasto ocasional
+729,598.76,0.85,1.6,Gran gasto ocasional
+730,316.31,1.05,4.02,Gran gasto ocasional
+731,567.23,1.41,2.41,Gran gasto ocasional
+732,485.25,2.73,4.53,Gran gasto ocasional
+733,247.84,0.63,3.91,Poco implicados
+734,560.76,0.71,3.09,Gran gasto ocasional
+735,305.95,0.53,2.9,Gran gasto ocasional
+736,531.08,2.38,2.39,Gran gasto ocasional
+737,475.49,1.43,1.45,Gran gasto ocasional
+738,433.31,0.81,0.37,Gran gasto ocasional
+739,539.33,1.47,2.17,Gran gasto ocasional
+740,608.83,0.44,1.31,Gran gasto ocasional
+741,355.6,0.51,2.17,Gran gasto ocasional
+742,481.22,0.23,4.54,Gran gasto ocasional
+743,488.86,1.11,2.12,Gran gasto ocasional
+744,487.41,1.28,3.53,Gran gasto ocasional
+745,569.17,0.2,1.56,Gran gasto ocasional
+746,494.86,2.24,2.25,Gran gasto ocasional
+747,407.38,2.37,2.02,Gran gasto ocasional
+748,445.12,1.35,2.63,Gran gasto ocasional
+749,573.95,2.25,3.31,Gran gasto ocasional
+750,505.61,2.12,1.97,Gran gasto ocasional
+751,436.55,0.47,3.08,Gran gasto ocasional
+752,477.98,2.28,3.76,Gran gasto ocasional
+753,513.86,2.39,2.54,Gran gasto ocasional
+754,591.75,0.57,3.1,Gran gasto ocasional
+755,486.84,0.48,5.11,Gran gasto ocasional
+756,475.01,1.2,4.26,Gran gasto ocasional
+757,541.33,1.46,1.86,Gran gasto ocasional
+758,640.0,1.42,2.53,Gran gasto ocasional
+759,457.79,1.62,1.48,Gran gasto ocasional
+760,580.88,2.53,3.75,Gran gasto ocasional
+761,350.43,0.99,1.31,Gran gasto ocasional
+762,352.55,2.34,2.7,Gran gasto ocasional
+763,465.01,1.35,4.11,Gran gasto ocasional
+764,493.75,0.63,1.78,Gran gasto ocasional
+765,539.75,0.42,3.75,Gran gasto ocasional
+766,721.48,0.66,3.45,Gran gasto ocasional
+767,365.24,2.26,2.26,Gran gasto ocasional
+768,502.4,0.33,2.25,Gran gasto ocasional
+769,452.54,1.34,0.85,Gran gasto ocasional
+770,662.84,0.93,3.58,Gran gasto ocasional
+771,617.57,1.87,1.54,Gran gasto ocasional
+772,663.96,1.16,4.21,Gran gasto ocasional
+773,308.76,1.81,3.21,Gran gasto ocasional
+774,577.62,1.93,4.49,Gran gasto ocasional
+775,479.7,1.64,2.99,Gran gasto ocasional
+776,461.5,0.19,3.4,Gran gasto ocasional
+777,633.51,0.9,2.43,Gran gasto ocasional
+778,622.9,0.86,3.16,Gran gasto ocasional
+779,426.25,2.45,1.68,Gran gasto ocasional
+780,507.43,0.52,2.82,Gran gasto ocasional
+781,706.12,0.62,3.7,Gran gasto ocasional
+782,295.41,2.34,1.24,Gran gasto ocasional
+783,446.34,1.29,3.6,Gran gasto ocasional
+784,422.97,2.09,3.07,Gran gasto ocasional
+785,550.32,1.13,2.09,Gran gasto ocasional
+786,793.73,0.97,5.58,Gran gasto ocasional
+787,524.06,0.13,2.67,Gran gasto ocasional
+788,453.18,2.83,2.95,Gran gasto ocasional
+789,460.96,0.93,2.72,Gran gasto ocasional
+790,628.31,0.2,3.36,Gran gasto ocasional
+791,550.65,0.6,3.69,Gran gasto ocasional
+792,756.26,1.26,3.36,Gran gasto ocasional
+793,295.88,1.45,2.92,Gran gasto ocasional
+794,318.14,1.3,1.31,Gran gasto ocasional
+795,510.38,2.33,3.51,Gran gasto ocasional
+796,491.39,1.23,1.64,Gran gasto ocasional
+797,488.94,0.88,2.81,Gran gasto ocasional
+798,475.49,2.66,3.48,Gran gasto ocasional
+799,387.18,0.66,4.85,Gran gasto ocasional
+800,328.3,1.28,3.7,Gran gasto ocasional
+801,541.24,1.31,2.78,Gran gasto ocasional
+802,579.69,1.56,3.42,Gran gasto ocasional
+803,538.25,0.82,3.87,Gran gasto ocasional
+804,568.54,1.61,3.8,Gran gasto ocasional
+805,541.8,2.08,2.87,Gran gasto ocasional
+806,481.81,0.19,4.54,Gran gasto ocasional
+807,524.98,0.55,3.02,Gran gasto ocasional
+808,403.22,0.68,3.87,Gran gasto ocasional
+809,584.75,2.78,4.0,Gran gasto ocasional
+810,539.12,0.68,3.43,Gran gasto ocasional
+811,400.52,2.26,2.94,Gran gasto ocasional
+812,523.0,2.78,1.28,Gran gasto ocasional
+813,395.21,1.11,1.21,Gran gasto ocasional
+814,602.01,1.61,2.27,Gran gasto ocasional
+815,556.64,0.53,4.28,Gran gasto ocasional
+816,687.53,1.66,2.16,Gran gasto ocasional
+817,368.46,0.63,3.79,Gran gasto ocasional
+818,496.7,1.62,3.68,Gran gasto ocasional
+819,508.17,0.63,2.84,Gran gasto ocasional
+820,384.71,1.33,2.78,Gran gasto ocasional
+821,420.7,0.19,3.39,Gran gasto ocasional
+822,541.77,1.39,1.67,Gran gasto ocasional
+823,460.67,1.44,1.88,Gran gasto ocasional
+824,451.01,1.56,2.71,Gran gasto ocasional
+825,497.72,1.14,2.6,Gran gasto ocasional
+826,503.04,0.36,1.59,Gran gasto ocasional
+827,620.23,0.19,3.67,Gran gasto ocasional
+828,659.68,2.29,2.16,Gran gasto ocasional
+829,487.94,1.24,2.4,Gran gasto ocasional
+830,585.99,0.13,3.79,Gran gasto ocasional
+831,669.25,1.16,3.82,Gran gasto ocasional
+832,607.8,1.2,2.66,Gran gasto ocasional
+833,418.36,0.94,2.49,Gran gasto ocasional
+834,380.5,2.31,3.28,Gran gasto ocasional
+835,580.52,2.61,3.3,Gran gasto ocasional
+836,479.68,0.43,1.58,Gran gasto ocasional
+837,415.19,2.03,2.5,Gran gasto ocasional
+838,463.64,1.41,3.91,Gran gasto ocasional
+839,617.06,1.72,2.51,Gran gasto ocasional
+840,549.83,0.35,2.09,Gran gasto ocasional
+841,491.42,0.6,1.92,Gran gasto ocasional
+842,79.41,0.92,1.87,Poco implicados
+843,4.49,1.11,0.44,Poco implicados
+844,94.08,0.88,0.37,Poco implicados
+845,-2.7,1.03,0.27,Poco implicados
+846,55.85,2.06,2.6,Poco implicados
+847,61.41,0.48,0.49,Poco implicados
+848,79.89,0.97,0.3,Poco implicados
+849,53.85,1.19,0.82,Poco implicados
+850,36.88,1.2,1.02,Poco implicados
+851,68.36,1.41,0.33,Poco implicados
+852,63.4,1.33,1.17,Poco implicados
+853,52.48,1.3,0.83,Poco implicados
+854,14.01,1.71,1.78,Poco implicados
+855,128.42,1.96,2.2,Poco implicados
+856,147.65,1.01,0.99,Poco implicados
+857,21.61,1.52,0.99,Poco implicados
+858,108.62,0.93,1.97,Poco implicados
+859,39.58,1.53,0.96,Poco implicados
+860,89.02,1.34,2.65,Poco implicados
+861,127.41,1.26,2.06,Poco implicados
+862,96.48,0.26,0.46,Poco implicados
+863,119.86,1.88,1.4,Poco implicados
+864,17.24,0.58,2.93,Poco implicados
+865,43.31,0.98,1.57,Poco implicados
+866,97.02,1.23,1.41,Poco implicados
+867,77.65,0.96,3.46,Poco implicados
+868,150.53,1.27,1.68,Poco implicados
+869,115.8,0.87,1.79,Poco implicados
+870,89.74,0.75,1.56,Poco implicados
+871,140.9,0.59,1.89,Poco implicados
+872,88.17,0.76,3.03,Poco implicados
+873,91.17,1.07,1.38,Poco implicados
+874,93.05,0.56,0.76,Poco implicados
+875,82.08,0.86,3.24,Poco implicados
+876,55.81,1.48,1.65,Poco implicados
+877,111.31,1.45,1.95,Poco implicados
+878,105.88,0.43,2.58,Poco implicados
+879,105.78,1.19,2.46,Poco implicados
+880,132.26,1.28,0.11,Poco implicados
+881,76.37,1.13,1.9,Poco implicados
+882,93.52,1.57,0.98,Poco implicados
+883,81.66,1.06,1.57,Poco implicados
+884,42.2,1.43,1.3,Poco implicados
+885,70.61,1.4,0.67,Poco implicados
+886,47.26,1.24,0.99,Poco implicados
+887,-41.44,1.52,0.26,Poco implicados
+888,104.64,0.87,3.11,Poco implicados
+889,59.5,1.57,0.95,Poco implicados
+890,84.13,1.3,0.58,Poco implicados
+891,90.82,0.47,0.78,Poco implicados
+892,48.74,0.77,4.6,Poco implicados
+893,22.96,0.69,2.25,Poco implicados
+894,55.81,1.79,1.28,Poco implicados
+895,72.3,1.63,0.78,Poco implicados
+896,127.52,0.59,1.14,Poco implicados
+897,57.1,1.22,2.34,Poco implicados
+898,99.18,1.12,1.28,Poco implicados
+899,70.69,1.29,1.19,Poco implicados
+900,109.82,0.62,1.87,Poco implicados
+901,51.04,1.05,0.75,Poco implicados
+902,114.85,0.53,0.95,Poco implicados
+903,62.91,0.71,2.94,Poco implicados
+904,11.47,1.36,0.62,Poco implicados
+905,40.62,1.32,0.78,Poco implicados
+906,42.46,1.29,1.08,Poco implicados
+907,79.45,1.03,0.68,Poco implicados
+908,36.5,1.1,1.42,Poco implicados
+909,95.78,1.94,1.8,Poco implicados
+910,110.62,1.56,0.99,Poco implicados
+911,62.11,0.75,1.97,Poco implicados
+912,47.23,1.56,1.93,Poco implicados
+913,83.77,0.86,1.01,Poco implicados
+914,13.27,1.42,0.91,Poco implicados
+915,40.63,1.44,1.09,Poco implicados
+916,95.09,2.06,1.41,Poco implicados
+917,159.23,0.65,1.91,Poco implicados
+918,145.81,1.0,3.2,Poco implicados
+919,117.19,1.25,0.33,Poco implicados
+920,27.11,0.13,0.92,Poco implicados
+921,113.69,0.55,1.51,Poco implicados
+922,143.36,1.05,0.45,Poco implicados
+923,57.84,1.43,0.86,Poco implicados
+924,79.44,1.75,0.95,Poco implicados
+925,84.13,0.99,1.01,Poco implicados
+926,34.07,1.43,1.01,Poco implicados
+927,107.2,1.36,1.27,Poco implicados
+928,85.04,1.35,0.85,Poco implicados
+929,32.3,0.49,0.14,Poco implicados
+930,131.66,0.73,0.82,Poco implicados
+931,-30.16,0.68,0.37,Poco implicados
+932,89.38,1.34,1.93,Poco implicados
+933,106.15,0.97,1.19,Poco implicados
+934,158.6,1.09,1.28,Poco implicados
+935,158.88,1.17,1.84,Poco implicados
+936,82.84,2.16,2.24,Poco implicados
+937,52.89,0.97,1.23,Poco implicados
+938,84.04,2.31,0.96,Poco implicados
+939,203.6,0.78,1.11,Poco implicados
+940,71.05,0.72,2.83,Poco implicados
+941,114.97,0.99,1.41,Poco implicados
+942,75.45,1.44,1.09,Poco implicados
+943,34.58,0.46,0.74,Poco implicados
+944,104.38,0.76,1.59,Poco implicados
+945,17.73,0.87,1.23,Poco implicados
+946,61.9,1.43,1.42,Poco implicados
+947,38.77,0.94,1.05,Poco implicados
+948,141.24,0.82,2.41,Poco implicados
+949,119.74,0.54,2.42,Poco implicados
+950,68.12,0.75,0.46,Poco implicados
+951,56.91,0.86,1.24,Poco implicados
+952,66.92,2.04,1.63,Poco implicados
+953,60.07,0.8,2.35,Poco implicados
+954,101.85,0.92,1.0,Poco implicados
+955,177.0,0.54,2.63,Poco implicados
+956,23.26,2.05,1.04,Poco implicados
+957,88.92,0.38,0.72,Poco implicados
+958,46.74,0.36,0.9,Poco implicados
+959,82.02,1.51,1.43,Poco implicados
+960,67.7,0.99,1.52,Poco implicados
+961,131.48,0.85,1.49,Poco implicados
+962,118.6,1.28,1.94,Poco implicados
+963,14.53,0.43,0.93,Poco implicados
+964,122.13,0.77,1.27,Poco implicados
+965,141.31,1.74,1.72,Poco implicados
+966,115.44,1.16,0.68,Poco implicados
+967,78.06,1.16,1.83,Poco implicados
+968,35.52,1.04,1.19,Poco implicados
+969,64.78,0.65,1.92,Poco implicados
+970,109.25,0.62,0.78,Poco implicados
+971,116.01,0.54,2.22,Poco implicados
+972,42.02,0.8,0.47,Poco implicados
+973,93.04,1.78,1.89,Poco implicados
+974,136.48,0.32,0.23,Poco implicados
+975,58.44,0.16,1.52,Poco implicados
+976,127.2,0.81,0.87,Poco implicados
+977,81.72,0.82,2.63,Poco implicados
+978,143.51,0.91,1.83,Poco implicados
+979,107.11,0.76,0.19,Poco implicados
+980,83.63,1.24,1.63,Poco implicados
+981,55.83,1.78,3.02,Poco implicados
+982,92.27,0.21,0.71,Poco implicados
+983,72.46,2.14,2.71,Poco implicados
+984,30.53,1.31,0.94,Poco implicados
+985,80.82,2.02,2.6,Poco implicados
+986,9.48,1.27,0.71,Poco implicados
+987,66.5,0.68,0.31,Poco implicados
+988,105.59,0.43,0.12,Poco implicados
+989,-10.39,1.27,0.65,Poco implicados
+990,109.51,1.04,0.71,Poco implicados
+991,76.96,0.75,0.41,Poco implicados
+992,95.17,1.05,1.25,Poco implicados
+993,48.43,1.1,0.29,Poco implicados
+994,17.51,0.6,0.95,Poco implicados
+995,49.62,0.85,1.34,Poco implicados
+996,79.99,1.27,0.88,Poco implicados
+997,151.43,0.66,1.94,Poco implicados
+998,68.29,0.98,1.15,Poco implicados
+999,42.27,0.73,0.99,Poco implicados
+1000,84.17,0.92,2.75,Poco implicados
+1001,111.85,0.82,0.99,Poco implicados
+1002,99.85,0.36,1.64,Poco implicados
+1003,134.11,1.44,1.58,Poco implicados
+1004,79.9,0.29,1.06,Poco implicados
+1005,98.94,1.02,0.9,Poco implicados
+1006,85.56,0.84,1.09,Poco implicados
+1007,16.86,1.06,1.39,Poco implicados
+1008,38.21,0.66,1.88,Poco implicados
+1009,43.41,0.46,0.44,Poco implicados
+1010,76.84,0.4,2.13,Poco implicados
+1011,66.49,0.7,0.67,Poco implicados
+1012,124.56,1.52,2.35,Poco implicados
+1013,54.23,0.71,0.49,Poco implicados
+1014,84.16,1.32,1.36,Poco implicados
+1015,16.74,1.65,2.35,Poco implicados
+1016,66.67,1.32,0.34,Poco implicados
+1017,89.02,0.73,1.32,Poco implicados
+1018,92.62,1.45,1.02,Poco implicados
+1019,144.59,0.78,1.34,Poco implicados
+1020,50.74,0.77,2.95,Poco implicados
+1021,99.45,0.8,0.52,Poco implicados
+1022,76.9,1.09,0.88,Poco implicados
+1023,58.77,0.61,1.36,Poco implicados
+1024,45.63,1.12,0.98,Poco implicados
+1025,92.75,1.44,2.83,Poco implicados
+1026,6.94,0.19,1.68,Poco implicados
+1027,79.14,1.01,1.51,Poco implicados
+1028,115.62,1.1,0.9,Poco implicados
+1029,84.44,0.85,0.39,Poco implicados
+1030,91.38,0.63,3.06,Poco implicados
+1031,72.38,0.97,1.1,Poco implicados
+1032,96.98,0.29,1.32,Poco implicados
+1033,109.14,1.17,1.08,Poco implicados
+1034,36.35,0.91,0.5,Poco implicados
+1035,84.48,0.1,0.74,Poco implicados
+1036,93.43,0.85,1.79,Poco implicados
+1037,91.39,0.6,1.44,Poco implicados
+1038,118.28,0.47,1.68,Poco implicados
+1039,48.47,1.26,0.58,Poco implicados
+1040,70.87,1.82,1.71,Poco implicados
+1041,93.04,0.61,0.37,Poco implicados
+1042,94.11,1.66,2.03,Poco implicados
+1043,69.95,1.47,1.87,Poco implicados
+1044,107.67,1.57,0.69,Poco implicados
+1045,105.56,0.74,1.32,Poco implicados
+1046,64.23,0.52,0.48,Poco implicados
+1047,129.82,1.28,1.13,Poco implicados
+1048,48.25,1.32,2.76,Poco implicados
+1049,-11.08,0.78,0.45,Poco implicados
+1050,223.52,0.72,1.03,Poco implicados
+1051,94.66,1.11,2.6,Poco implicados
+1052,46.45,0.68,1.09,Poco implicados
+1053,125.62,0.58,1.08,Poco implicados
+1054,65.83,1.7,1.79,Poco implicados
+1055,41.83,0.93,1.91,Poco implicados
+1056,15.66,0.37,1.9,Poco implicados
+1057,35.92,2.11,2.7,Poco implicados
+1058,98.22,0.91,1.25,Poco implicados
+1059,92.47,1.84,2.28,Poco implicados
+1060,102.59,0.88,2.54,Poco implicados
+1061,94.05,1.15,0.2,Poco implicados
+1062,75.7,1.03,0.28,Poco implicados
+1063,66.8,0.95,0.88,Poco implicados
+1064,45.26,1.01,3.43,Poco implicados
+1065,35.78,1.08,1.83,Poco implicados
+1066,109.01,0.38,2.47,Poco implicados
+1067,134.08,0.4,1.28,Poco implicados
+1068,158.15,0.57,0.63,Poco implicados
+1069,98.43,0.17,1.45,Poco implicados
+1070,86.08,0.64,0.49,Poco implicados
+1071,72.87,1.56,1.2,Poco implicados
+1072,84.14,0.7,0.57,Poco implicados
+1073,98.64,1.6,1.85,Poco implicados
+1074,118.71,1.32,0.45,Poco implicados
